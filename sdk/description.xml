@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<descriptor>
+  <title>DUSK Nearest Guide (HUD Radar)</title>
+  <author>gugu</author>
+  <content>All</content>
+  <summary>HUD 实时指引距离玩家最近的存活敌人、按本关顺序逐阶段推进的钥匙与锁门（先当前颜色钥匙再对应门后进入下一把钥匙），以及按出生点距离排成固定队列、逐个发现不跳转的秘密地点。界面标记采用 BepInEx 插件实现，此 description.xml 仅按官方 SDK 元数据格式提供，供归档与展示使用。</summary>
+  <preview>preview.png</preview>
+</descriptor>
